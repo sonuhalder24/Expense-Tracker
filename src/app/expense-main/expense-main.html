@@ -1,0 +1,18 @@
+<div class="expense-container">
+  <div class="form-section">
+    <app-expense-form></app-expense-form>
+    <app-expense-summery></app-expense-summery>
+  </div>
+
+  <div class="list-section">
+    <h3>Your Expenses</h3>
+    <div *ngIf="expenses.length === 0; else elseBlock">
+      <h5>No Expense to display</h5>
+    </div>
+    <ng-template #elseBlock>
+      <div>
+        <app-expense-card *ngFor="let expense of expenses" [expense]="expense"></app-expense-card>
+      </div>
+    </ng-template>
+  </div>
+</div>

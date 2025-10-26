@@ -1,0 +1,26 @@
+.card-style{
+  background-color: #f0dbec;      /* white background */
+  border-radius: 12px;            /* rounded corners */
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);  /* soft shadow */
+  padding: 16px 20px;             /* inner spacing */
+  margin: 12px 0;                 /* space between cards */
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  border-left: 6px solid #4CAF50; /* green stripe */
+  width: 500px;             /* fixed width for the card */
+}
+.card-style:hover {
+  transform: translateY(-3px);    /* lift effect on hover */
+  box-shadow: 0 6px 12px rgba(0,0,0,0.15);
+}
+
+button{
+    background-color: red;
+    color: white;
+    border: none;
+    padding: 5px 10px;
+    cursor: pointer;
+    
+    width: 100px;
+    font-size:medium;
+    border-radius: 50px; /* ✅ makes it oval */
+}

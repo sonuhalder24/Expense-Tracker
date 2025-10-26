@@ -1,0 +1,28 @@
+h3{
+    font-weight: bold;
+    color: rgb(85, 7, 7);
+    text-decoration: underline;
+}
+h5{
+    color: rgb(121, 15, 15);
+}
+.expense-container {
+  display: flex;                /* two-column layout */
+  justify-content:space-between;
+  gap: 20px;
+  
+}
+/* Left form section */
+.form-section {
+  flex: 1;                      /* take equal space */
+  padding-left: 20px;
+  padding-right: 20px;
+}
+
+/* Right card section */
+.list-section {
+  flex: 1;                      /* a bit wider */
+  padding-left: 20px;
+  padding-right: 20px;
+}
+
